@@ -49,7 +49,7 @@ CONTEXT_MAP = [
      ["no", "nah", "cap", "wrong", "pepeno", "feelsbad"]),
 
     # Sad / negative
-    (r"\b(sad|rip|oof|damn|unfortunate|miss|cry|crying|depressed|lonely|hurt|pain|:()\b",
+    (r"(?:\b(sad|rip|oof|damn|unfortunate|miss|cry|crying|depressed|lonely|hurt|pain)\b|:\()",
      ["😢", "😭", "💔", "😔", "🥺"],
      ["sad", "rip", "oof", "cry", "feelsbadman", "pepesad", "peeposad"]),
 
